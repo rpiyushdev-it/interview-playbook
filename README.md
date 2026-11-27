@@ -1,5 +1,8 @@
 # LEETCODE
 
+### Resource
+- https://github.com/liquidslr/leetcode-company-wise-problems
+
 ## Format
 
 - Question
